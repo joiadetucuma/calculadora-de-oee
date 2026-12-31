@@ -1,0 +1,6 @@
+{
+  "name": "OEE Pulse",
+  "description": "Calculadora industrial de OEE hora a hora e diário com gestão de SKUs por linha, apontamento de paradas, gráficos em tempo real e exportação executiva em PDF, imagem e Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
